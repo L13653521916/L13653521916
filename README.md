@@ -63,7 +63,7 @@ You are my <img src="https://visitor-badge.laobi.icu/badge?page_id=L13653521916&
 - Full loop: auth → chat → workflow design → execution trace
 
 ### 🌿 TCM-RAG · 中医知识检索问答平台
-> Traditional Chinese Medicine knowledge retrieval & QA platform · *Repo coming soon*
+> Traditional Chinese Medicine knowledge retrieval & QA platform · [github.com/L13653521916/tcm-rag](https://github.com/L13653521916/tcm-rag)
 
 - **FAISS-HNSW + BM25** hybrid retrieval · relevance hit rate **35% → 89%**
 - **CoT + ReAct** Agent with evidence evaluation & refusal mechanism
